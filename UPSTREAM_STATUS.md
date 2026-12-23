@@ -1,6 +1,6 @@
 # 上游模块状态
 
-最后检查：2026-12-23 13:50 UTC
+最后检查：2026-12-23 22:57 UTC
 
 QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录公开模块可访问性和内容摘要。
 
@@ -8,7 +8,7 @@ QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录�
 |---|---:|---|
 | `http://127.0.0.1:9999，更新配置后请长按风车-更新，然后重启代理` | error | `InvalidURL` |
 | `http://interface3.music.163.com]，添加喜马拉雅去广告` | error | `ValueError` |
-| `http://ip-api.com/json/?lang=zh-CN` | error | `URLError` |
+| `http://ip-api.com/json/?lang=zh-CN` | 200 | `e3b0c44298fc` |
 | `http://www.gstatic.com/generate_204` | 204 | `e3b0c44298fc` |
 | `https://223.5.5.5/dns-query` | error | `HTTPError` |
 | `https://223.6.6.6/dns-query` | error | `HTTPError` |
@@ -38,7 +38,7 @@ QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录�
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/YouTube/YouTube.list` | 200 | `e3b0c44298fc` |
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/Apple/Apple.list` | 200 | `e3b0c44298fc` |
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/AppleTV/AppleTV.list` | 200 | `e3b0c44298fc` |
-| `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/BiliBili/BiliBili.list` | error | `HTTPError` |
+| `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/BiliBili/BiliBili.list` | 200 | `e3b0c44298fc` |
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/China/China.list` | 200 | `e3b0c44298fc` |
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/Claude/Claude.list` | 200 | `e3b0c44298fc` |
 | `https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/DingTalk/DingTalk.list` | 200 | `e3b0c44298fc` |
