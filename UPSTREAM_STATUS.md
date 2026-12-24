@@ -1,6 +1,6 @@
 # 上游模块状态
 
-最后检查：2026-12-24 13:54 UTC
+最后检查：2026-12-24 22:56 UTC
 
 QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录公开模块可访问性和内容摘要。
 
@@ -78,24 +78,24 @@ QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录�
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Direct.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Global.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/GlobalMedia.png` | 200 | `e3b0c44298fc` |
-| `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Google.png` | 200 | `e3b0c44298fc` |
+| `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Google.png` | error | `HTTPError` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Netease_Music.png` | 200 | `e3b0c44298fc` |
-| `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Spotify.png` | 200 | `e3b0c44298fc` |
+| `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Spotify.png` | error | `HTTPError` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/WeChat.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/Weibo.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/YouTube.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/Koolson/Qure/raw/master/IconSet/mini/bilibili.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/blob/master/README.md` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/baiduwangpan.png` | 200 | `e3b0c44298fc` |
-| `https://github.com/ddgksf2013/Icon/raw/master/qx/caiyuntianqi.png` | 200 | `e3b0c44298fc` |
-| `https://github.com/ddgksf2013/Icon/raw/master/qx/douban.png` | 200 | `e3b0c44298fc` |
+| `https://github.com/ddgksf2013/Icon/raw/master/qx/caiyuntianqi.png` | error | `HTTPError` |
+| `https://github.com/ddgksf2013/Icon/raw/master/qx/douban.png` | error | `HTTPError` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/gaode.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/search.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/xianyu.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/xiaohongshu.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Icon/raw/master/qx/zhihu.png` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/AmapAds.conf` | 200 | `e3b0c44298fc` |
-| `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/CaiYunAds.conf` | 200 | `e3b0c44298fc` |
+| `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/CaiYunAds.conf` | error | `HTTPError` |
 | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/NeteaseAds.conf` | 200 | `e3b0c44298fc` |
 | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/WeiboAds.conf` | 200 | `e3b0c44298fc` |
@@ -105,18 +105,18 @@ QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录�
 | `https://github.com/ddgksf2013/Rewrite/raw/master/Html/Q-Search.conf` | 200 | `e3b0c44298fc` |
 | `https://github.githubassets.com/images/modules/site/integrators/google.png` | error | `HTTPError` |
 | `https://limbopro.com/Adblock4limbo.conf` | error | `HTTPError` |
-| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js` | 200 | `e3b0c44298fc` |
+| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js` | error | `HTTPError` |
+| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json` | error | `HTTPError` |
+| `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js` | error | `HTTPError` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AI.png` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png` | 200 | `e3b0c44298fc` |
+| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png` | error | `HTTPError` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney.png` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png` | 200 | `e3b0c44298fc` |
+| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png` | error | `HTTPError` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Streaming.png` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png` | 200 | `e3b0c44298fc` |
+| `https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png` | error | `HTTPError` |
 | `https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png` | 200 | `e3b0c44298fc` |
@@ -130,7 +130,7 @@ QX 会按照配置中的 `update-interval` 自动更新模块；本表只记录�
 | `https://raw.githubusercontent.com/chavyleung/scripts/master/chavy.box.js` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/ai.png` | 200 | `e3b0c44298fc` |
 | `https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/googlevoice.png` | 200 | `e3b0c44298fc` |
-| `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf` | 200 | `e3b0c44298fc` |
+| `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf` | error | `HTTPError` |
 | `https://shrtm.nu/gCi` | error | `HTTPError` |
 | `https://t.me/ddgksf2021` | 200 | `e3b0c44298fc` |
 | `https://你的第二个私有订阅地址` | error | `UnicodeEncodeError` |
